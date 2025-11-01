@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Gill Sans", "Segoe UI", "Trebuchet MS", sans-serif;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    min-height: 70px;
+    background: rgba(5, 7, 12, 0.02);
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img,
+.logofooter img {
+    height: 50px;
+    width: auto;
+}
+
+nav a,
+footer a {
+    font-weight: 600;
+    padding: 2em;
+    color: black;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #7D8683;
+}
+
+.header .logo img:hover {
+    transform: scale(1.2);
+    color: #7D8683;
+}
+
+.header .btn button {
+    font-weight: 700;
+    padding: 9px 25px;
+    background: rgba(5, 7, 12, 0.1);
+    border: none;
+    border-radius: 55px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+}
+
+.header .btn button:hover {
+    transform: scale(1.2);
+    color: #deeae6;
+    background: rgba(5, 7, 12, 0.5)
+}
+
+h1 {
+    text-align: center;
+    margin: 50px 0px;
+    font-size: 1.8rem;
+}
+
+.fotohome {
+    width: 75vw;
+    max-width: 1000px;
+    min-width: 320px;
+    margin: auto;
+}
+
+.niños {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0px 3px 5px rgba(15, 15, 15, .5);
+}
+
+.footer {
+    background: rgba(5, 7, 12, 0.01);
+    cursor: pointer;
+}
+
+.logofooter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+span {  
+    width:300px ;
+    height: 300px;
+}
+
+
+.Redes .social:first-child {
+    background-color: black;
+}
+
+.Redes .social:nth-child(2) {
+    background-color: #3b5998;
+}
+
+.Redes .social:nth-child(3) {
+    background-color:#0e76a8;
+}
+
+.Redes .social:nth-child(4) {
+    background-color: #C13584;
+}
+
+.Redes .social:nth-child(5) {
+    background-color: #5FFC7B;
+}
+
+.Redes .social:nth-child(6) {
+    background-color: #F4B400;
+}
+
+.social {
+    padding-inline: 7px;
+    padding-block:6px ;
+    border-radius: 50px;
+    color: white;
+    width: 30px;
+    height: 30px;
+}
+
+.card {
+    display: flex;
+    text-align: center;
+    margin-inline: 32px;
+    margin-top: 32px;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
+
+.logofooter img:hover {
+    transform: scale(1.2);
+    color: #7D8683;
+}
+
+.section {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.cuerpof {
+    display: flex;
+    justify-content: center;
+}
+
+div h2 {
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.suscribete div {
+    display: flex;
+}
+
+.suscribete form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.suscribete input {
+    background: none;
+    border: solid 2px gray;
+    padding: 2px 6px;
+}
+
+.suscribete button {
+    padding: 2px 20px;
+}
+
+.derechos {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgba(5, 7, 12, 0.03);
+}
+
+.login {
+    background-color: rgba(5, 7, 12, 0.04);
+    margin: auto;
+    width: 90%;
+    max-width: 400px;
+    padding: 4.5em 3em;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px -5px rgb(0, 0, 0 /30%);
+    text-align: center;
+}
